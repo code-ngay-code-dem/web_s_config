@@ -110,6 +110,15 @@
       "isLandscape": false
     },
     {
+      "gameID": 509,
+      "prefabName": "data/prefabs/ico_sdbx100",
+      "position": 0,
+      "type": 1,
+      "isEnable": true,
+      "gameDisplayName": "Sun Rồng X100",
+      "isLandscape": true
+    },
+    {
       "gameID": 407,
       "prefabName": "data/prefabs/ico_sicbo",
       "position": 0,
