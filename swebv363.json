@@ -289,6 +289,14 @@
       "typeGame": 1
     },
     {
+      "gameID": 446,
+      "prefabName": "data/prefabs/ico_avengers",
+      "position": 1,
+      "type": 3,
+      "isEnable": true,
+      "typeGame": 3
+    },
+    {
       "gameID": 218,
       "prefabName": "data/prefabs/ico_slot_avenger",
       "position": 1,
