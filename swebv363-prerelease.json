@@ -177,7 +177,7 @@
       "isEnable": true,
       "isLandscape": false,
       "typeGame": 1,
-      "isMaintain": true
+      "isMaintain": false
     },
     {
       "gameID": 305,
