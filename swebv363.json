@@ -2,15 +2,15 @@
   "host_domain": "https://cfg.azhkthg1.com/",
   "api_domain": "https://api.azhkthg1.com/",
   "phising_domain": "https://sara.eu.com/",
-  "gemwin_lp_url": "gemwin.here",
-  "lp_domain": "https://sunwin.supplies/",
+  "gemwin_lp_url": "gemwin.haus",
+  "lp_domain": "https://sunwin.accountants/",
   "lp_domain_zo": "https://zowin.wales/",
   "lp_domain_nhat": "https://nhatvip.nyc/",
   "rs_domain": "https://staticmt.net/",
   "rs_domain_88": "https://bundle.sungame.net/",
   "sport_domain": "https://sport.azhkthg1.com/",
   "web_domains": {
-    "sun.win": "https://web.sunwin.supplies/",
+    "sun.win": "https://web.sunwin.accountants/",
     "nhat.vip": "https://play.nhatvip.nyc/",
     "zo.win": "https://web.zowin.wales/"
   },
