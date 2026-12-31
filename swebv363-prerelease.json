@@ -432,7 +432,7 @@
       "typeGame": 3
     },
     {
-      "gameID": 333,
+      "gameID": 449,
       "prefabName": "data/prefabs/ico_locmanhuy",
       "position": 2,
       "type": 2,
@@ -440,7 +440,7 @@
       "typeGame": 3
     },
     {
-      "gameID": 334,
+      "gameID": 448,
       "prefabName": "data/prefabs/ico_lototiphu",
       "position": 2,
       "type": 2,
