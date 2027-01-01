@@ -185,6 +185,15 @@
       "typeGame": 1
     },
     {
+      "gameID": 309,
+      "prefabName": "data/prefabs/ico_baucua_jackpot_livestream",
+      "position": 1,
+      "type": 1,
+      "isEnable": true,
+      "gameDisplayName": "Bầu Cua Livestream",
+      "typeGame": 1
+    },
+    {
       "gameID": 326,
       "prefabName": "data/prefabs/ico_sbdaga",
       "position": 1,
